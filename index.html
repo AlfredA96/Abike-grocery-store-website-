@@ -1,14 +1,113 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Abike Grocery Store</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abike Mart Grocery Store</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#1d4350,#a43931);
+  color:white;
+  text-align:center;
+}
+
+/* HEADER */
+header {
+  padding:40px 20px;
+}
+
+header h1 {
+  font-size:8vw;
+}
+
+header p {
+  font-size:4.5vw;
+}
+
+/* BUTTON */
+.btn {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:white;
+  color:#a43931;
+  text-decoration:none;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+/* PRODUCTS */
+section {
+  padding:40px 20px;
+}
+
+.products {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+}
+
+.card {
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer {
+  background:#000;
+  padding:20px;
+  margin-top:30px;
+}
+
+@media(min-width:768px){
+  header h1 {font-size:40px;}
+  header p {font-size:18px;}
+}
+</style>
 </head>
+
 <body>
 
-  <h1>Welcome to ABIKE Grocery Store</h1>
-  <p>Fresh food and groceries delivered to your doorstep.</p>
+<header>
+  <h1>Welcome to Abike Mart Grocery Store</h1>
+  <p>Fresh groceries delivered to your doorstep.</p>
 
-  <button>Order on WhatsApp</button>
+  <a class="btn" href="https://wa.me/2348164197961" target="_blank">
+    Order on WhatsApp
+  </a>
+</header>
+
+<section>
+  <h2>Our Products</h2>
+
+  <div class="products">
+
+    <div class="card">Rice</div>
+    <div class="card">Beans</div>
+    <div class="card">Garri</div>
+    <div class="card">Vegetables</div>
+    <div class="card">Tomatoes</div>
+    <div class="card">Pepper</div>
+    <div class="card">Cooking Oil</div>
+    <div class="card">Snacks</div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose Us</h2>
+  <p>We provide fresh, affordable and quality groceries for your daily needs. Fast delivery and trusted service.</p>
+</section>
+
+<footer>
+  <p>Contact us on WhatsApp: 08164197961</p>
+  <p>© 2026 Abike Mart Grocery Store</p>
+</footer>
 
 </body>
 </html>
